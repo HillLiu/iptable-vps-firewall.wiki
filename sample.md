@@ -1,0 +1,20 @@
+```
+#!/bin/bash
+
+# Set network
+EXT_IF="venet0:0"
+
+# service open to outside
+OPEN_PORT="2222"
+
+## Trust
+ALLOW_HOSTS=(
+    "1.1.1.1"
+    "2.2.2.2"
+    "3.3.3.3"
+)
+
+host=$(printf " %s" "${ALLOW_HOSTS[@]}")
+
+/yourpath/iptable-util -e $EXT_IF -o "$OPEN_PORT" -t "$host" 
+```
