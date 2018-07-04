@@ -1,10 +1,10 @@
 ```
 #!/bin/bash
 
-# Set network
+## Set outside network
 EXT_IF="venet0:0"
 
-# service open to outside
+## Service open to outside
 OPEN_PORT="80 443 22"
 
 ## Trust
