@@ -7,7 +7,7 @@ EXT_IF="venet0:0"
 ## Service open to outside
 OPEN_PORT="80 443 22"
 
-## Trust
+## Trust (open all ports)
 ALLOW_HOSTS=(
     "1.1.1.1"
     "2.2.2.2"
