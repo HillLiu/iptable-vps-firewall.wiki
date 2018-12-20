@@ -8,13 +8,13 @@ EXT_IF="eth0"
 OPEN_PORT="80 443 22"
 
 ## Trust (open all ports)
-ALLOW_HOSTS=(
+TRUST_HOSTS=(
     "1.1.1.1"
     "2.2.2.2"
     "3.3.3.3"
 )
 
-host=$(printf " %s" "${ALLOW_HOSTS[@]}")
+host=$(printf " %s" "${TRUST_HOSTS[@]}")
 
 /yourpath/iptable-util -e $EXT_IF -o "$OPEN_PORT" -t "$host" 
 ```
