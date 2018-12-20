@@ -2,7 +2,7 @@
 #!/bin/bash
 
 ## Set outside network
-EXT_IF="venet0:0"
+EXT_IF="eth0"
 
 ## Service open to outside
 OPEN_PORT="80 443 22"
