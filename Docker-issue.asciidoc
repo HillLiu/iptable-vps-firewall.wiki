@@ -1,1 +1,4 @@
 https://github.com/chaifeng/ufw-docker
+
+## Docker's open port with iptable
+The open port not same with expose port, you should use container's private port.
