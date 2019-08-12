@@ -5,7 +5,24 @@ toc::[]
 = Iptable
 
 == Restricting
-https://dotblogs.com.tw/ghoseliang/2012/10/05/75289
+* https://dotblogs.com.tw/ghoseliang/2012/10/05/75289
+* https://netfilter.org/documentation/HOWTO/packet-filtering-HOWTO-7.html
+----
+       rate (pkt/s)  
+             ^        .---.
+             |       / DoS \
+             |      /       \
+Edge of DoS -|.....:.........\.......................
+ = (limit *  |    /:          \
+limit-burst) |   / :           \         .-.
+             |  /  :            \       /   \
+             | /   :             \     /     \
+End of DoS  -|/....:..............:.../.......\..../.
+ = limit     |     :              :`-'         `--'
+-------------+-----+--------------+------------------> time (s)
+   LOGIC =>  Match | Didn't Match |    Match
+----
+
 
 == explain with chart
 http://www.zsythink.net/archives/1199
