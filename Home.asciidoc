@@ -29,3 +29,6 @@ http://www.zsythink.net/archives/1199
 
 == Iptable command line example
 https://dotblogs.com.tw/ghoseliang/2012/10/05/75289
+
+== Iptable help
+https://manpages.debian.org/unstable/iptables/iptables.8.en.html
