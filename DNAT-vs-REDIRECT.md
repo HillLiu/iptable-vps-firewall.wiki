@@ -1,0 +1,1 @@
+https://serverfault.com/questions/179200/difference-beetween-dnat-and-redirect-in-iptables
