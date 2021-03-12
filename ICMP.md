@@ -1,0 +1,1 @@
+https://web.archive.org/web/20210312102400/https://blog.romanrii.com/using-icmp-to-deliver-shellcode
