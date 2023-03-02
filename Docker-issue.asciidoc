@@ -7,3 +7,19 @@ The open port not same with expose port, you should use container's private port
 
 == Docker fixed idea
 https://github.com/chaifeng/ufw-docker
+
+== Urgent reset
+```
+    sudo iptables -P INPUT   ACCEPT
+    sudo iptables -P OUTPUT  ACCEPT
+    sudo iptables -P FORWARD ACCEPT
+    sudo iptables -F
+    sudo iptables -X
+    sudo iptables -t nat -F
+    sudo iptables -t nat -X
+    sudo iptables -t mangle -F
+    sudo iptables -t mangle -X
+    sudo iptables -Z
+
+    sudo systemctl restart docker.service
+```
